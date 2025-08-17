@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: linear-gradient(to right, #2b5876, #4e4376);
+  min-height: 100vh;
+  max-width: 100vw;
+  font-family: 'Montserrat', 'Poppins', 'Roboto', 'Raleway';
+  line-height: 1.5;
+  color: white;
+}
+
+.layer-blur {
+  height: 0;
+  width: 30rem;
+  position: absolute;
+  top: 20%;
+  right: 0;
+  box-shadow: 0 0 700px 15px white;
+  rotate: -30deg;
+  z-index: -1;
+}
+
+.container {
+  width: 100%;
+  margin: 12px auto;
+  padding: 0 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1rem 5rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 300;
+  position: absolute;
+  left: 2%;
+  font-family: 'Raleway';
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  margin-left: 6%;
+
+}
+
+nav a {
+  font-size: 1rem;
+  letter-spacing: 0.1rem;
+  transition: color 0.2s ease;
+  text-decoration: none;
+  color: inherit;
+}
+
+nav a:hover {
+  color: #a7a7a7;
+}
+
+.contact {
+  display: flex;
+  width: 100%;
+  height: 120vh;
+}
+
+span {
+  color: white;
+  position: absolute;
+  left: 46%;
+  top: 20%;
+  /* margin: 90px auto; */
+}
+
+.CT {
+  color: white;
+  position: absolute;
+  font-weight: 900;
+  font-size: 50px;
+  left: 39%;
+  top: 20%;
+
+}
+
+.contact1 {
+  position: absolute;
+  left: 2%;
+  top: 35%;
+  /* border: 1px solid white; */
+  width: 45%;
+  height: 100%;
+
+}
+
+.contact-details1 {
+  width: 70%;
+  height: 15%;
+  background-color: rgba(0, 0, 0, 0.447);
+  position: absolute;
+  top: 15%;
+  left: 15%;
+  border-radius: 10px;
+}
+
+.phone {
+  width: 12%;
+  height: 50%;
+  border: 1px solid black;
+  border-radius: 30px;
+  /* margin: 30px auto; */
+  /* text-align: center; */
+  margin-left: 50px;
+  margin-top: 20px;
+  background-color: rgba(32, 32, 32, 0.701);
+}
+
+.phone span {
+  font-size: 30px;
+  margin: 7px;
+  color: aliceblue;
+  position: absolute;
+  left: 11.5%;
+  top: 15%;
+}
+
+.contact-details1:hover {
+  box-shadow: 2px 2px 10px rgb(202, 202, 202);
+
+}
+
+.contact-details2 {
+  width: 70%;
+  height: 15%;
+  background-color: rgba(0, 0, 0, 0.447);
+  position: absolute;
+  top: 40%;
+  left: 15%;
+  border-radius: 10px;
+}
+
+.contact-details2:hover {
+  box-shadow: 2px 2px 10px rgb(202, 202, 202);
+}
+
+.contact-details3 {
+  width: 70%;
+  height: 15%;
+  background-color: rgba(0, 0, 0, 0.447);
+  position: absolute;
+  top: 65%;
+  left: 15%;
+  border-radius: 10px;
+}
+
+
+.contact-details3:hover {
+  box-shadow: 2px 2px 10px rgb(202, 202, 202);
+}
+
+.contact2 {
+  position: absolute;
+  right: 2%;
+  top: 40%;
+  /* border-left: 1px solid rgba(255, 255, 255, 0.384); */
+  width: 45%;
+  height: 110%;
+}
+
+.inp {
+  margin: 60px 0 0 70px;
+  z-index: -10;
+  padding: 10px;
+}
+.inp1 {
+  margin: 20px 0 0 70px;
+  z-index: -10;
+  padding: 10px;
+}
+
+label {
+  color: white;
+}
+
+.btn{
+  margin: 9% 15%;
+  padding:  10px 30px;
+  color: black;
+  background-color: #a7a7a7;
+  border: none;
+  border-radius: 12px;
+}
+.btn:hover{
+  color: black;
+  background-color: white;
+}

@@ -1,0 +1,582 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: linear-gradient(to right, #2b5876, #4e4376);
+  min-height: 100vh;
+  max-width: 100vw;
+  font-family: 'Montserrat', 'Poppins', 'Roboto', 'Raleway';
+  line-height: 1.5;
+  color: white;
+}
+
+.layer-blur {
+  height: 0;
+  width: 30rem;
+  position: absolute;
+  top: 20%;
+  right: 0;
+  box-shadow: 0 0 700px 15px white;
+  rotate: -30deg;
+  z-index: -1;
+}
+
+.container {
+  width: 100%;
+  margin: 12px auto;
+  padding: 0 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1rem 5rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 300;
+  position: absolute;
+  left: 2%;
+  font-family: 'Raleway';
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  margin-left: 6%;
+
+}
+
+nav a {
+  font-size: 1rem;
+  letter-spacing: 0.1rem;
+  transition: color 0.2s ease;
+  text-decoration: none;
+  color: inherit;
+}
+
+nav a:hover {
+  color: #a7a7a7;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(90vh -6rem);
+}
+
+.headings {
+  position: absolute;
+  right: 0;
+  top: 30%;
+  display: flex;
+  flex-direction: column;
+}
+
+.headings h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  font-style: oblique;
+}
+
+.headings p {
+  font-size: 1.2rem;
+  letter-spacing: 0.05rem;
+  max-width: 35rem;
+  color: rgba(161, 161, 161, 0.589);
+  font-family: 'Poppins';
+}
+
+.image img {
+  position: absolute;
+  top: 10%;
+  left: -110%;
+  width: 30rem;
+}
+
+.mission-container {
+  display: row;
+  gap: 2rem;
+  width: 100%;
+  height: 80%;
+  margin-top: 2rem;
+  position: absolute;
+  top: 120%;
+  /* border: 1px solid rgba(161, 161, 161, 0.589); */
+}
+
+.mission-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.mission-card {
+  position: absolute;
+  /* top: 6%; */
+  left: 0;
+  width: 35%;
+  height: 60%;
+  border-radius: 10px;
+  margin: 2% 15% 0 5%;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.mission-card h6,
+.vision-card h6 {
+  font-size: 2.5rem;
+  text-align: center;
+}
+
+.mission-card h6:hover,
+.vision-card h6:hover {
+  transform: scale(1.09);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.mission-card b,
+.vision-card b {
+  font-size: 1.5rem;
+  text-align: center;
+  margin: 0 35%;
+}
+
+.mission-card p,
+.vision-card p {
+  font-size: 0.9rem;
+  max-width: 50rem;
+  margin: 10%;
+}
+
+.vision-card {
+  position: absolute;
+  /* top: 6%; */
+  right: 0;
+  width: 35%;
+  height: 60%;
+  margin: 2% 5% 0 15%;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.journey-container {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 220%;
+  border: 1px solid rgba(161, 161, 161, 0.589);
+  width: 100%;
+  height: 90%;
+}
+
+.journey-container h3 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin: 4% 20%;
+}
+
+.journey-container span {
+  position: absolute;
+  right: 30%;
+  top: 50%;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.timeline {
+  position: relative;
+  width: 300px;
+  height: 4px;
+  rotate: 90deg;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  border-radius: 4px;
+  margin: 10%;
+}
+
+.dot {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border: 3px solid #2575fc;
+  border-radius: 50%;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  bottom: 30px;
+  rotate: -90deg;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  white-space: nowrap;
+  display: none;
+}
+
+.dot.active .tooltip {
+  display: block;
+}
+
+/* Dot positions */
+.dot.start {
+  left: 0%;
+}
+
+.dot.middle {
+  left: 50%;
+}
+
+.dot.end {
+  left: 100%;
+}
+
+.team {
+  display: flex;
+  position: absolute;
+  top: 320%;
+  gap: 10%;
+  height: 90%;
+  width: 90%;
+}
+
+.team h3 {
+  font-size: 2.5rem;
+  position: absolute;
+  right: 30%;
+}
+
+.team-card {
+  margin-top: 10%;
+  margin-right: 5%;
+  width: 65%;
+  height: 45%;
+  border: 1px solid rgb(150, 150, 150);
+  border-radius: 10px;
+}
+
+.team-card:hover {
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.team-card img {
+  width: 90px;
+  height: 90px;
+  margin: 15px 50px;
+  border-radius: 50px;
+}
+
+.team-card h6 {
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+
+footer {
+  background: rgba(65, 65, 65, 0.85);
+  /* dark transparent background */
+  color: white;
+  width: 100%;
+  position: absolute;
+  bottom: -360%;
+  padding: 40px 20px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  /* 4 equal columns */
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.footer-left h2 {
+  font-size: 22px;
+  color: #ffffff;
+  margin: 10px 70px;
+  font-family: "Raleway";
+}
+
+.footer-left span {
+  font-size: 14px;
+  color: #ddd;
+}
+
+.footer-center {
+  display: flex;
+  gap: 40px;
+  /* spacing between left and right center */
+}
+
+.center-left a {
+  display: block;
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  margin: 6px 0;
+  transition: color 0.3s ease;
+}
+
+.center-left a:hover {
+  color: #a7a7a7;
+}
+
+.center-right h6 {
+  font-size: 14px;
+  margin: 8px 0;
+  font-weight: normal;
+}
+
+.center-right a {
+  color: skyblue;
+  text-decoration: none;
+}
+
+.center-right a:hover {
+  text-decoration: underline;
+}
+
+.footer-right h6 {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.social-icons a {
+  margin-right: 12px;
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  /* hover zoom */
+}
+
+.footer-right input {
+  margin-top: 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.footer-right button {
+  padding: 8px 14px;
+  margin-left: 6px;
+  border: none;
+  background: #0077B5;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.footer-right button:hover {
+  background: #005582;
+}
+
+.bottom {
+  text-align: center;
+  position: absolute;
+  bottom: 0%;
+  left: 45%;
+  font-size: 13px;
+  color: #bbb;
+}
+
+@media (max-width: 1024px) {
+  header {
+    flex-direction: column;
+    padding: 1rem 2rem;
+  }
+
+  nav {
+    margin-left: 0;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .headings {
+    position: static;
+    text-align: center;
+    margin-top: 2rem;
+  }
+
+  .image img {
+    position: static;
+    display: block;
+    margin: 0 auto;
+    width: 60%;
+  }
+
+  .mission-container {
+    position: static;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .mission-card,
+  .vision-card {
+    position: static;
+    width: 80%;
+    height: auto;
+  }
+
+  .journey-container {
+    position: static;
+    margin: 4rem auto;
+    height: auto;
+  }
+
+  .timeline {
+    rotate: 0deg;
+    width: 100%;
+    height: 6px;
+    margin: 3rem auto;
+  }
+
+  .dot {
+    top: -6px;
+  }
+
+  .tooltip {
+    rotate: 0deg;
+    bottom: 40px;
+  }
+
+  .team {
+    position: static;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 3rem;
+  }
+
+  .team-card {
+    width: 80%;
+    height: auto;
+    margin-bottom: 2rem;
+  }
+
+  footer {
+    position: static;
+    margin-top: 3rem;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+   nav {
+   display: none;
+  }
+  header h1 {
+    font-size: 1.5rem;
+    position: static;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  .headings h2 {
+    font-size: 2rem;
+  }
+
+  .headings p {
+    font-size: 1rem;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  .mission-card,
+  .vision-card {
+    width: 90%;
+  }
+
+  .journey-container h3 {
+    font-size: 2rem;
+    margin: 2rem 0;
+  }
+  .journey-container span {
+    font-size: 1.2rem;
+    margin: 3rem;
+  }
+
+  .team h3 {
+    position: static;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .team-card img {
+    margin: 15px auto;
+    display: block;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .footer-center {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .bottom {
+    position: static;
+    margin-top: 2rem;
+    left: 0;
+  }
+}
+
+/* Small Mobile (≤480px) */
+@media (max-width: 480px) {
+  nav {
+   display: none;
+  }
+
+  .headings h2 {
+    font-size: 1.5rem;
+  }
+
+  .headings p {
+    font-size: 0.9rem;
+  }
+
+  .team-card h6 {
+    font-size: 1.2rem;
+  }
+
+  footer {
+    padding: 20px 10px;
+  }
+
+  .footer-left h2 {
+    margin: 0;
+    font-size: 18px;
+  }
+}
