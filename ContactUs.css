@@ -26,7 +26,7 @@ body {
 
 .container {
   width: 100%;
-  margin: 12px auto;
+  margin: auto;
   padding: 0 2rem;
   position: relative;
   overflow: hidden;
@@ -34,26 +34,22 @@ body {
 
 header {
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
   align-items: center;
-  padding: 1rem 5rem;
+  padding: 1rem 2rem;
 }
 
 header h1 {
   margin: 0;
   font-size: 2rem;
-  font-weight: 300;
-  position: absolute;
-  left: 2%;
+  font-weight: 600;
   font-family: 'Raleway';
 }
 
 nav {
   display: flex;
   align-items: center;
-  gap: 3rem;
-  margin-left: 6%;
-
+  gap: 2rem;
 }
 
 nav a {
@@ -68,138 +64,153 @@ nav a:hover {
   color: #a7a7a7;
 }
 
+/* Contact Section */
 .contact {
   display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
   width: 100%;
-  height: 120vh;
-}
-
-span {
-  color: white;
-  position: absolute;
-  left: 46%;
-  top: 20%;
-  /* margin: 90px auto; */
+  min-height: 100vh;
+  padding: 4rem 2rem;
+  flex-wrap: wrap;
+  /* For responsiveness */
 }
 
 .CT {
-  color: white;
-  position: absolute;
   font-weight: 900;
-  font-size: 50px;
-  left: 39%;
-  top: 20%;
-
+  font-size: 3rem;
+  text-align: center;
+  width: 100%;
+  margin-bottom: 2rem;
 }
 
+/* Left Side Contact Details */
 .contact1 {
-  position: absolute;
-  left: 2%;
-  top: 35%;
-  /* border: 1px solid white; */
-  width: 45%;
-  height: 100%;
-
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
 
-.contact-details1 {
-  width: 70%;
-  height: 15%;
-  background-color: rgba(0, 0, 0, 0.447);
-  position: absolute;
-  top: 15%;
-  left: 15%;
+.contact-details1,
+.contact-details2,
+.contact-details3 {
+  width: 100%;
+  padding: 1.2rem;
+  background-color: rgba(0, 0, 0, 0.45);
   border-radius: 10px;
+  transition: box-shadow 0.3s ease;
+}
+
+.contact-details1:hover,
+.contact-details2:hover,
+.contact-details3:hover {
+  box-shadow: 2px 2px 12px rgba(255, 255, 255, 0.4);
 }
 
 .phone {
-  width: 12%;
-  height: 50%;
-  border: 1px solid black;
-  border-radius: 30px;
-  /* margin: 30px auto; */
-  /* text-align: center; */
-  margin-left: 50px;
-  margin-top: 20px;
-  background-color: rgba(32, 32, 32, 0.701);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(32, 32, 32, 0.7);
+  margin-bottom: 1rem;
 }
 
 .phone span {
-  font-size: 30px;
-  margin: 7px;
-  color: aliceblue;
-  position: absolute;
-  left: 11.5%;
-  top: 15%;
+  font-size: 1.5rem;
+  color: white;
+  position: static;
 }
 
-.contact-details1:hover {
-  box-shadow: 2px 2px 10px rgb(202, 202, 202);
-
-}
-
-.contact-details2 {
-  width: 70%;
-  height: 15%;
-  background-color: rgba(0, 0, 0, 0.447);
-  position: absolute;
-  top: 40%;
-  left: 15%;
-  border-radius: 10px;
-}
-
-.contact-details2:hover {
-  box-shadow: 2px 2px 10px rgb(202, 202, 202);
-}
-
-.contact-details3 {
-  width: 70%;
-  height: 15%;
-  background-color: rgba(0, 0, 0, 0.447);
-  position: absolute;
-  top: 65%;
-  left: 15%;
-  border-radius: 10px;
-}
-
-
-.contact-details3:hover {
-  box-shadow: 2px 2px 10px rgb(202, 202, 202);
-}
-
+/* Right Side Form */
 .contact2 {
-  position: absolute;
-  right: 2%;
-  top: 40%;
-  /* border-left: 1px solid rgba(255, 255, 255, 0.384); */
-  width: 45%;
-  height: 110%;
+  flex: 1;
+  min-width: 300px;
+  padding: 2rem;
+  background-color: rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
 }
 
-.inp {
-  margin: 60px 0 0 70px;
-  z-index: -10;
-  padding: 10px;
-}
+.inp,
 .inp1 {
-  margin: 20px 0 0 70px;
-  z-index: -10;
+  display: block;
+  width: 90%;
+  margin: 1rem auto;
   padding: 10px;
+  border-radius: 6px;
+  border: none;
 }
 
 label {
-  color: white;
+  display: block;
+  margin: 0.5rem 0;
+  font-weight: bold;
 }
 
-.btn{
-  margin: 9% 15%;
-  padding:  10px 30px;
+.btn {
+  display: block;
+  margin: 2rem auto;
+  padding: 12px 30px;
   color: black;
   background-color: #a7a7a7;
   border: none;
   border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
 }
-.btn:hover{
-  color: black;
+
+.btn:hover {
   background-color: white;
+  color: black;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .CT {
+    font-size: 2.5rem;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact {
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+  }
+
+  .CT {
+    font-size: 2rem;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .CT {
+    font-size: 1.8rem;
+  }
+
+  .inp,
+  .inp1 {
+    width: 100%;
+  }
+
+  .btn {
+    width: 100%;
+  }
 }
